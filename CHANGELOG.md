@@ -1,5 +1,7 @@
 # Kickform 3.0.0 · Android beta
 
+[Download the signed APK](https://raw.githubusercontent.com/tivaro42/KickForm/v3.0.0/downloads/Kickform-3.apk) · [SHA-256 checksum](https://github.com/tivaro42/KickForm/blob/v3.0.0/SHA256SUMS)
+
 First public GitHub release. Android 8+ with a current Android System WebView.
 
 - Explore daily picks, same-match selections, bookmaker price comparisons and the avoid list.

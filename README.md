@@ -2,7 +2,7 @@
 
 Football match analysis and bet tracking for Android 8 and later. Compare team form, explore goal markets and keep a record of your selections across ten European leagues.
 
-**[Download the signed Android app](https://github.com/tivaro42/KickForm/releases/download/v3.0.0/Kickform-3.apk)** · [Release notes](CHANGELOG.md)
+**[Download the signed Android app](https://raw.githubusercontent.com/tivaro42/KickForm/v3.0.0/downloads/Kickform-3.apk)** · [Release notes](CHANGELOG.md)
 
 <img src="screenshots/Home.png" width="30%" alt="Today's picks"> <img src="screenshots/Analysis.png" width="30%" alt="Match analysis"> <img src="screenshots/Live.png" width="30%" alt="In-play statistics">
 
