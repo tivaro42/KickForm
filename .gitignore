@@ -1,0 +1,13 @@
+.private/
+.env*
+*.jks
+*.keystore
+*.p12
+*.apk
+*.idsig
+*.zip
+local.properties
+node_modules/
+.gradle/
+build/
+/*.png

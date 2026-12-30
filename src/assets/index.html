@@ -1,0 +1,48 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src https://media.api-sports.io">
+<title>Kickform 3</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:620px;background:#0b0e11;color:#f7f8fb;font:14px Arial,sans-serif;--lime:#c0fa58;--grey:#a3aab4;color-scheme:dark}
+main,header{padding:0 17px}main{padding-bottom:110px}header,.row,nav,.team,.chips,.title{display:flex;align-items:center;gap:9px}header,.row,nav,.title{justify-content:space-between}header{height:73px}
+button,select,input{font:inherit;color:inherit;background:none;border:none;cursor:pointer;padding:0}button:active{opacity:.7}button:disabled{opacity:.6}
+b{font-weight:700}strong,.brand,h1,h2{letter-spacing:-.7px}.brand{font:bold italic 23px Arial;letter-spacing:-1.2px}.brand span,.green{color:var(--lime)}
+svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.brand svg{fill:var(--lime);stroke:none;width:33px;height:32px}
+.circle{width:41px;height:41px;border-radius:50%;background:#1b2026;display:grid;place-items:center}
+small,.muted,footer{font-size:12px;color:var(--grey);line-height:1.5}p{line-height:1.55}h1{font-size:29px;margin:4px 0 16px;letter-spacing:-1.2px}h2{font-size:20px;margin:20px 0 12px}h3{font-size:16px;margin:8px 0 13px}
+.eyebrow{font-size:11px;text-transform:uppercase;font-weight:bold;letter-spacing:1.4px}
+.chips{overflow:auto;scrollbar-width:none;margin:0 -17px 15px;padding:0 17px;gap:7px}
+.chips button,.tag{background:#191e24;white-space:nowrap;padding:11px 15px;border:1px solid #282f36;border-radius:23px;color:#c5cbd1;font-size:13px;font-weight:bold}
+.chips .on,.cta{color:#10170a;background:var(--lime);border-color:transparent}
+.tag{font-size:11px;padding:7px 10px;color:var(--lime)}
+article,.card,.hero{display:block;text-align:left;width:100%;padding:16px;background:#171c22;border:1px solid #252c33;border-radius:19px;margin-bottom:11px;overflow:hidden}
+.hero{position:relative;background:radial-gradient(ellipse at 93% -8%,#8cba38 0,transparent 49%),linear-gradient(160deg,#304421,#17221e 48%,#141b1b);border:1px solid #506735;padding:19px}
+.pitch{position:absolute;right:-55px;top:-19px;width:195px;height:114px;transform:rotate(-25deg);opacity:.38;stroke:#eeffbc;stroke-width:1.2;pointer-events:none}
+.hero h2{font:bold italic 30px Arial;letter-spacing:-1.6px;margin:8px 0 18px}.hero .team{font-size:16px}
+.team{font-weight:bold;min-width:0;overflow-wrap:anywhere}
+.logo,img{width:29px;height:31px;object-fit:contain;flex:none}
+.logo{display:grid;place-items:center;background:linear-gradient(112deg,var(--c) 40%,#ffffff60 40% 54%,var(--c) 54%),var(--c);clip-path:polygon(0 9%,50% 0,100% 9%,94% 68%,78% 86%,50% 100%,22% 86%,6% 68%);font:bold 11px Arial;text-shadow:0 1px 4px black;color:white}
+.line{border-top:1px solid #ffffff18;padding:11px 0}.line:first-child{border:0}
+.num{font-weight:bold;color:var(--lime);font-size:17px;white-space:nowrap}.hero .num{font-size:19px}
+.cta,.alt{display:block;width:100%;border-radius:13px;padding:14px 9px;font-weight:bold;text-align:center;margin:9px 0 0}
+.alt{background:#2b333c}.cta svg{width:18px;height:18px;margin-right:6px}.big{font-size:24px;letter-spacing:-1px;display:block;margin-top:3px}
+.track{height:5px;background:#30373c;border-radius:8px;overflow:hidden;margin:10px 0}.track div{height:100%;background:var(--lime);border-radius:8px;transform-origin:left;animation:grow .45s ease-out}
+@keyframes grow{from{transform:scaleX(0)}}@media(prefers-reduced-motion:reduce){.track div{animation:none}}
+nav{position:fixed;bottom:0;width:100%;max-width:620px;background:#12161bf9;border-top:1px solid #2a3035;padding:12px 0 15px;z-index:2;gap:0}
+nav button{flex:1;font-size:11px;color:#929ba6}nav svg{display:block;margin:0 auto 6px}nav .on{color:var(--lime);font-weight:bold}
+dialog{width:min(100%,560px);background:#11161b;color:white;border:1px solid #333a40;border-radius:24px 24px 0 0;margin:auto auto 0;padding:0 17px 28px;max-height:92vh;overflow:auto}
+dialog::backdrop{background:#020408b8}.title{position:sticky;top:0;background:#11161b;padding:12px 0;z-index:1}.title h2{margin:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}section{padding:12px;background:#1c2229;border-radius:14px;overflow-wrap:anywhere;min-width:0}
+em{font: bold 10px Arial;display:inline-block;width:16%;text-align:center;background:#246545;padding:5px 0;border-radius:4px}em.L{background:#913d4c}em.D{background:#505963}
+input,select{background:#222931;border:1px solid #37414c;padding:12px;width:100%;border-radius:10px;margin:6px 0 15px}
+.report{white-space:pre-wrap;line-height:1.6;overflow-wrap:anywhere}
+footer{padding:16px;text-align:center}#err{color:#ffd582;margin:0 16px;overflow-wrap:anywhere}
+ .deck{display:flex;gap:10px;overflow:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.deck>*{flex:none;width:91%;scroll-snap-align:start}
+.ring{display:grid;place-items:center;width:58px;height:58px;background:radial-gradient(#171c22 60%,transparent 62%),conic-gradient(var(--lime) var(--p),#323b43 0);border-radius:50%;font-weight:bold;flex:none}
+.tools{display:flex;gap:7px;overflow:auto;scrollbar-width:none;margin-bottom:15px}.tools button{white-space:nowrap;padding:10px 12px;width:auto;margin:0;font-size:13px}
+.heat{height:8px;display:flex;border-radius:5px;overflow:hidden;background:#39444c;margin-bottom:15px}.heat i{background:#c0fa58}.heat i+i{background:#70b5ff}
+.pitch{animation:drift 10s ease-in-out alternate infinite}@keyframes drift{to{transform:translate(-15px,7px) rotate(-19deg)}}@media(prefers-reduced-motion:reduce){.pitch{animation:none}}
+.hero:before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(90deg,#fff6 0 2px,transparent 2px 8px);mask-image:linear-gradient(black,transparent)}
+</style>
+<header id="head"></header><div id="err"></div><main id="page"></main><nav id="nav"></nav><dialog id="modal"></dialog>
+<script src="model.js"></script><script src="data.js"></script><script src="ui.js"></script><script src="plus.js"></script><script src="bets.js"></script></html>
