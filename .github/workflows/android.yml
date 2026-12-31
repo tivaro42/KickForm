@@ -7,13 +7,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - run: node server/test.mjs
       - name: Compile and verify test APK
         run: |
           export TOOLS="$ANDROID_HOME/build-tools/35.0.0"
@@ -36,8 +40,8 @@ jobs:
           export KEYPASS="$(openssl rand -hex 24)"
           keytool -genkeypair -keystore "$KEYSTORE" -storepass:env KEYPASS -alias test -keyalg RSA -validity 30 -dname CN=Test
           bash build.sh
-          mv Kickform-3.apk Kickform-test.apk
-      - uses: actions/upload-artifact@v4
+          mv Kickform-4.apk Kickform-test.apk
+      - uses: actions/upload-artifact@v6
         with:
           name: Kickform-test
           path: Kickform-test.apk

@@ -1,33 +1,30 @@
-# Kickform 3
+# Kickform 4.0 · Android beta
 
-Football match analysis and bet tracking for Android 8 and later. Compare team form, explore goal markets and keep a record of your selections across ten European leagues.
+For adults 18+ where lawful. This free app compares football statistics, suggests selections and tracks user-entered bets. It cannot place bets or cash out. Estimates and delayed prices can be wrong. Both historical simulations lost money. See [validation](VALIDATION.md).
 
-**[Download the signed Android app](https://raw.githubusercontent.com/tivaro42/KickForm/v3.0.0/downloads/Kickform-3.apk)** · [Release notes](CHANGELOG.md)
+<img src="screenshots/Home.png" width="30%" alt="Home"> <img src="screenshots/Builder.png" width="30%" alt="Builder"> <img src="screenshots/Daylight.png" width="30%" alt="Light theme">
 
-<img src="screenshots/Home.png" width="30%" alt="Today's picks"> <img src="screenshots/Analysis.png" width="30%" alt="Match analysis"> <img src="screenshots/Live.png" width="30%" alt="In-play statistics">
+Screenshots use fictional teams and statistics for demonstration. Real team names may appear.
 
-Screenshots use fictional demo data. [Fixtures](screenshots/Fixtures.png) · [My bets](screenshots/Bets.png)
+## Installation
 
-## Install
+Use the signed Kickform-4.apk on Android 8+ with a current WebView. Install over Kickform 2 or 3 without uninstalling. Package io.kickform.two, version code 9. Test builds use a different signing key. Version 1.5 stores data separately. The APK signing certificate SHA-256 is d1e914da6f79b7a630219fc4e0ba2f04f47e1f28d243cf14ef70bd9860938f12.
 
-Download the APK on Android, open it and follow the system installation prompts. Keep Android System WebView updated. Install over Kickform 2 to retain its settings. Kickform 1.5 uses separate storage, so keep that app installed if you need its history.
+- Leave keys blank for a limited key-free fixture window and Bet365 snapshots from Football-Data.co.uk. Check prices and schedules independently. No live scores in this mode.
+- For broader coverage, use an API-Sports API-Football key. Personal OpenAI access enables AI analysis. Scorers require league access, a confirmed lineup and 450 league minutes. Live stats and prices depend on the provider.
+- Tap the feed pill for appearance, favourite leagues, reminders, local export and backup. Saving direct settings disconnects the optional [gateway](server/README.md). Its use requires an operator, HTTPS hosting and an invitation token.
+- In Custom acca, select 2–10 different fixtures. Inclusion is mandatory. Explicit price filters exclude missing quotes. Different fixtures are assumed independent. In My bets, compatible full-time score markets within one match share the same score distribution. The app withholds estimates for unsupported combinations.
+- Record actual offers and partial payments manually. Remaining payout includes stake. Final settlement must exclude earlier partial payments. Check bookmaker rules and confirm corrections manually. Bankroll excludes demos and attributes partial returns to the final settlement period.
+- Local prediction history logs qualifying pre-match singles on dates viewed. It is not an independently audited record. Check results in batches of ten. Host and provider fixture IDs can differ. Historical selections from earlier releases may lack dates, model details or rates.
+- Alerts and adaptive updates are opt-in and foreground only. A single watched fixture is checked at a time, no faster than once per minute. Refreshes may cost two API requests. Low remaining quota slows or suspends polling. Sampled pressure needs complete shot, on-target and corner counters at both ends of each interval. These are approximations. Live scoring estimates exclude injury time. The standard feed lacks shot coordinates.
+- League results and estimated ranks exclude special tie rules and deductions. Rest and workload include league matches only. Card totals count yellow and red events separately. Player settlements need bookmaker confirmation.
 
-Leave API keys blank for the limited free fixture and odds feed. Open settings for optional live stats and AI. Keys and slips are encrypted locally using Android Keystore. Uninstalling deletes this data.
+## Data handling
 
-## Coverage and privacy
+Android Keystore protects local data with AES-GCM. A password-protected backup also requires the same installation key. Restore replaces local records. Clearing data or uninstalling invalidates backups. Store CSV exports privately. Delete exported files separately. API-Sports supplies badge and player images. AI requests send selected context, questions and, when requested, slip details to OpenAI or your operator. No subscriptions, advertising or automatic betting. Optional reminders cannot enforce financial limits.
 
-The demo is fictional. Use a direct API-Sports API-Football v3 key and optional OpenAI key with gpt-4.1-mini access. Each schedule costs up to two calls. Match updates use up to two per fixture, scorer checks up to seven. Stats, lineups, xG and current player seasons depend on coverage and plan. Badges load from API-Sports, CSVs from football-data.co.uk. Short in-memory caches reduce repeat calls. Tap refresh for scores. AI sends the displayed match context and, for cash-out reviews, slip amounts and selections to OpenAI. Provider charges may apply.
+## Development
 
-League positions use points, goal difference and goals scored, with no deduction or league-specific adjustments. CSVs can lag. Form and venue records are newest first. Attack and opposing defence rates are shrunk toward league means, combined with position, points per match, recent results and clean-sheet and blank rates. Independent Poisson scoring produces team and goal markets. Groups use distinct fixtures, at least five venue games per side and 55% per pick. Fair odds are model reciprocals. Independence, lineup changes and limited data can distort estimates. No guarantee of profitable selections.
+Use JDK 21, Android platform 35, build tools 35 and Eclipse ECJ 3.38.0. Configure TOOLS, ANDROID_JAR, ECJ, KEYSTORE and KEYPASS, then run bash build.sh. See the workflow for a disposable test key. Keep release keys outside Git.
 
-Scorer rates use confirmed starters with 450+ league minutes, goals per minute shrunk by four games and projected playing time based on average minutes per appearance. First-scorer estimates assume constant scoring rates. Penalty goals and shot totals are context, no penalty order or player xG is inferred. Injury counts are approximate. Check official results, especially scorer markets which require manual settlement. Cash-out comparison assumes a full payout or loss with no refunds. No bookmaker integration or bet execution.
-
-## Build and tests
-
-Use Android platform 35, build tools 35, Java 21, Eclipse ECJ 3.38.0 and zip. Set TOOLS to the build tools directory, ANDROID_JAR and ECJ to their jar paths, KEYSTORE to a private signing keystore and KEYPASS to its password. Run bash build.sh. Signing material is deliberately excluded. Keep your own signing key for future updates.
-
-Set HISTORY to the absolute path of the E0.csv file below. Run node test.cjs with Playwright and Chromium installed. Run node check.cjs E0.csv with Football-Data.co.uk 2025–26 Premier League results. This walk-forward check uses strictly earlier match days. The same season informed shrinkage adjustments, so it is a development check only.
-
-Version 3 is a free Android beta compatible with the version 2 signing certificate. No billing or shared provider accounts. Blank API settings enable the limited public schedule with Bet365 price snapshots via Football-Data.co.uk. Select Save settings with empty fields to exit demo. UK kickoffs are converted to device time. Keyed users can request odds by fixture. Odds are time-sensitive and require verification.
-
-Performance records qualifying pre-match singles when viewed in the daily load and checks FT results in batches of ten. Simulated returns exclude missing prices. The journal is local, not externally audited. Real bankroll uses manually recorded returns. In-app alerts update when refreshing followed games or open bets. Momentum needs multiple snapshots and complete counters. Next-goal and card effects are experimental. The current API lacks shot coordinates. No bet placement, subscription or background notifications. Test locally before sharing and confirm licensing and store eligibility.
+Use Node 22+, Playwright, /usr/bin/chromium and a local Football-Data 2025–26 Premier League CSV. Set HISTORY to its absolute path, then run node test.cjs, node check.cjs "$HISTORY" and node server/test.mjs. Test screenshots go to the checkout root. See VALIDATION.md for the multi-season benchmark. Run a physical Android upgrade, file export/restore and notification permission check before wider distribution.

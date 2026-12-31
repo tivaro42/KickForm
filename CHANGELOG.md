@@ -1,3 +1,12 @@
+# Kickform 4.0 · Test release
+
+- Freshness warnings, history with model versions, ten-league development benchmark.
+- Search, light and dark themes, fractional odds, favourites and reminders.
+- Opponent and low-score adjustments, league comparison, expanded markets and a 2–10 selection builder.
+- Foreground match alerts, adaptive refresh, cash-out history, partial payments, CSV, encrypted same-installation backups and optional private gateway.
+
+Install over v3. Back up important records first. Provider coverage varies. Android hardware validation, shared hosting, commercial licensing and billing remain outstanding. This is a free test build.
+
 # Kickform 3.0.0 · Android beta
 
 [Download the signed APK](https://raw.githubusercontent.com/tivaro42/KickForm/v3.0.0/downloads/Kickform-3.apk) · [SHA-256 checksum](https://github.com/tivaro42/KickForm/blob/v3.0.0/SHA256SUMS)
