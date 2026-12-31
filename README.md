@@ -1,6 +1,6 @@
 # Kickform
 
-[Download the signed Android APK](https://raw.githubusercontent.com/tivaro42/KickForm/v4.0.0/downloads/Kickform-4.apk) · [SHA-256 checksum](https://github.com/tivaro42/KickForm/blob/v4.0.0/SHA256SUMS) · [Validation report](https://github.com/tivaro42/KickForm/blob/v4.0.0/VALIDATION.md)
+[Download the signed Android APK](https://raw.githubusercontent.com/tivaro42/KickForm/v4.0.1/downloads/Kickform.apk) · [SHA-256 checksum](https://github.com/tivaro42/KickForm/blob/v4.0.1/SHA256SUMS) · [Validation report](https://github.com/tivaro42/KickForm/blob/v4.0.1/VALIDATION.md)
 
 For adults 18+ where lawful. This free app compares football statistics, suggests selections and tracks user-entered bets. It cannot place bets or cash out. Estimates and delayed prices can be wrong. Both historical simulations lost money. See [validation](VALIDATION.md).
 
@@ -10,7 +10,7 @@ Screenshots use fictional teams and statistics for demonstration. Real team name
 
 ## Installation
 
-Use the signed Kickform-4.apk on Android 8+ with a current WebView. Install over Kickform 2 or 3 without uninstalling. Package io.kickform.two, version code 9. Test builds use a different signing key. Version 1.5 stores data separately. The APK signing certificate SHA-256 is d1e914da6f79b7a630219fc4e0ba2f04f47e1f28d243cf14ef70bd9860938f12.
+Use the signed Kickform.apk on Android 8+ with a current WebView. Install over Kickform 2, 3 or 4 without uninstalling. Package io.kickform.two, version code 10. Test builds use a different signing key. Version 1.5 stores data separately. The APK signing certificate SHA-256 is d1e914da6f79b7a630219fc4e0ba2f04f47e1f28d243cf14ef70bd9860938f12.
 
 - Leave keys blank for a limited key-free fixture window and Bet365 snapshots from Football-Data.co.uk. Check prices and schedules independently. No live scores in this mode.
 - For broader coverage, use an API-Sports API-Football key. Personal OpenAI access enables AI analysis. Scorers require league access, a confirmed lineup and 450 league minutes. Live stats and prices depend on the provider.

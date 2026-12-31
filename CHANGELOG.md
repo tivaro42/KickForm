@@ -1,3 +1,9 @@
+# Kickform · v4.0.1 Android beta
+
+[Download the signed Android APK](https://raw.githubusercontent.com/tivaro42/KickForm/v4.0.1/downloads/Kickform.apk) · [SHA-256 checksum](https://github.com/tivaro42/KickForm/blob/v4.0.1/SHA256SUMS) · [Validation report](https://github.com/tivaro42/KickForm/blob/v4.0.1/VALIDATION.md)
+
+The Android launcher name stays Kickform across updates. The download filename is Kickform.apk. Install over the previous version without uninstalling to keep saved data. This beta uses the same package and signing certificate as v4.0.0.
+
 # Kickform 4.0.0 · Android beta
 
 [Download the signed Android APK](https://raw.githubusercontent.com/tivaro42/KickForm/v4.0.0/downloads/Kickform-4.apk) · [SHA-256 checksum](https://github.com/tivaro42/KickForm/blob/v4.0.0/SHA256SUMS) · [Validation report](https://github.com/tivaro42/KickForm/blob/v4.0.0/VALIDATION.md)
