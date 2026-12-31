@@ -9,5 +9,7 @@ java -jar "${ECJ:-/tmp/ecj.jar}" -1.8 -classpath "$jar" -d "$out/classes" src/Ma
 d8 --lib "$jar" --min-api 26 --output "$out/dex" "$out"/classes/io/kickform/two/*.class
 zip -jq "$out/base.apk" "$out/dex/classes.dex"
 zipalign -f 4 "$out/base.apk" "$out/app.apk"
-apksigner sign --ks "$KEYSTORE" --ks-pass env:KEYPASS --out Kickform-4.apk "$out/app.apk"
-apksigner verify Kickform-4.apk
+apksigner sign --ks "$KEYSTORE" --ks-pass env:KEYPASS --out Kickform.apk "$out/app.apk"
+apksigner verify Kickform.apk
+# Keep the launcher name stable across updates.
+aapt dump badging Kickform.apk | grep -Fx "application-label:'Kickform'"

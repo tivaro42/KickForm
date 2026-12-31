@@ -40,7 +40,7 @@ jobs:
           export KEYPASS="$(openssl rand -hex 24)"
           keytool -genkeypair -keystore "$KEYSTORE" -storepass:env KEYPASS -alias test -keyalg RSA -validity 30 -dname CN=Test
           bash build.sh
-          mv Kickform-4.apk Kickform-test.apk
+          mv Kickform.apk Kickform-test.apk
       - uses: actions/upload-artifact@v6
         with:
           name: Kickform-test
