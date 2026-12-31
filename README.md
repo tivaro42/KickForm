@@ -1,5 +1,7 @@
 # Kickform 4.0 · Android beta
 
+[Download the signed Android APK](https://raw.githubusercontent.com/tivaro42/KickForm/v4.0.0/downloads/Kickform-4.apk) · [SHA-256 checksum](https://github.com/tivaro42/KickForm/blob/v4.0.0/SHA256SUMS) · [Validation report](https://github.com/tivaro42/KickForm/blob/v4.0.0/VALIDATION.md)
+
 For adults 18+ where lawful. This free app compares football statistics, suggests selections and tracks user-entered bets. It cannot place bets or cash out. Estimates and delayed prices can be wrong. Both historical simulations lost money. See [validation](VALIDATION.md).
 
 <img src="screenshots/Home.png" width="30%" alt="Home"> <img src="screenshots/Builder.png" width="30%" alt="Builder"> <img src="screenshots/Daylight.png" width="30%" alt="Light theme">

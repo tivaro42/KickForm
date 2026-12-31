@@ -1,4 +1,6 @@
-# Kickform 4.0 · Test release
+# Kickform 4.0.0 · Android beta
+
+[Download the signed Android APK](https://raw.githubusercontent.com/tivaro42/KickForm/v4.0.0/downloads/Kickform-4.apk) · [SHA-256 checksum](https://github.com/tivaro42/KickForm/blob/v4.0.0/SHA256SUMS) · [Validation report](https://github.com/tivaro42/KickForm/blob/v4.0.0/VALIDATION.md)
 
 - Freshness warnings, history with model versions, ten-league development benchmark.
 - Search, light and dark themes, fractional odds, favourites and reminders.
